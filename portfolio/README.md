@@ -7,6 +7,14 @@ Os projetos abrangem **Python, SQL, Business Intelligence, bancos de dados e vis
 
 ## Projetos
 
+### Análise de Dados — Projeto Nossa Entrega
+
+Análise de dados de uma iniciativa voluntária de apoio a pessoas em situação de rua, envolvendo tratamento e validação de registros, análise exploratória da participação e recorrência de voluntários, avaliação da logística de transportes e desenvolvimento de dashboard interativo no Streamlit. O projeto utiliza nomes fictícios para preservar a identidade dos voluntários.
+
+**Tecnologias:** Python | Pandas | NumPy | Matplotlib | Plotly | Streamlit
+
+[Ver projeto](https://github.com/Jucastilla/projeto-nossa-entrega)
+
 ### Análise do Mercado Publicitário Audiovisual 
 
 Análise de dados públicos da ANCINE sobre obras publicitárias audiovisuais, envolvendo consolidação de 164 arquivos CSV, tratamento e análise exploratória dos dados, cruzamento entre bases e desenvolvimento de dashboard no Looker Studio.
