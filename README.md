@@ -24,13 +24,7 @@ Busco atuar como **Analista de Dados**, transformando dados em **análises e rec
 
 Projetos de **Análise de Dados** desenvolvidos em diferentes contextos de negócio, envolvendo **exploração, tratamento e validação de dados, SQL, programação, Business Intelligence, Machine Learning e visualização**, com foco na transformação de dados em **análises que apoiem a tomada de decisão**.
 
-<br>
-
-<a href="https://github.com/Jucastilla/Jucastilla/blob/main/portfolio/README.md">
-  <img src="./image/portfolio-banner.png" alt="Portfólio | Júlia Castilla" width="100%">
-</a>
-
-<br>
+**[Acessar meu portfólio online](https://julia-castilla-portfolio.streamlit.app/)**
 
 
 ## Contatos
