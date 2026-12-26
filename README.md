@@ -14,17 +14,18 @@ Exploro ainda o uso de **Inteligência Artificial Generativa** aplicada à anál
 
 ## Tecnologias e Ferramentas
 
-**Análise e Programação:** Python • SQL • pandas • NumPy • EDA • Estatística Descritiva • Estatística Aplicada  
+**Análise e Programação:** Python • SQL • Pandas • NumPy • EDA • Estatística Descritiva • Estatística Aplicada  
+**Marketing e Comunicação:** Buzzmonitor • Meta Business Suite • mLabs • Google Analytics (GA4) • Google Search Console • Social Listening • SEO  
 **Business Intelligence e Visualização:** Power BI • DAX • Power Query • Looker Studio • Matplotlib • Seaborn • Plotly • Dash • Streamlit  
 **Bancos e Engenharia de Dados:** Google BigQuery • MySQL • Modelagem de Dados • ETL • Limpeza e Validação de Dados  
 **Machine Learning:** Regressão Logística • Random Forest  
-**Ferramentas de Dados e Desenvolvimento:** Excel • Google Sheets • Google Analytics (GA4) • Google Search Console • Git • GitHub • Linux • Jupyter Notebook • Google Colab • Visual Studio Code
+**Ferramentas de Dados e Desenvolvimento:** Excel • Google Sheets • Git • GitHub • Linux • Jupyter Notebook • Google Colab • Visual Studio Code • ChatGPT • Claude
 
 ## Meu Portfólio
 
-Projetos de **Análise de Dados** desenvolvidos em diferentes contextos de negócio, envolvendo **exploração, tratamento e validação de dados, SQL, programação, Business Intelligence, Machine Learning e visualização**, com foco na transformação de dados em **análises que apoiem a tomada de decisão**.
+Meu portfólio reúne projetos que integram **análise de dados, marketing, comunicação e estratégia digital**, aplicados a diferentes contextos de negócio. Os trabalhos exploram o comportamento do consumidor, a inteligência de mercado e a análise de performance para identificar oportunidades, orientar decisões e desenvolver soluções criativas.
 
-**[Acessar meu portfólio online](https://julia-castilla-portfolio.streamlit.app/)**
+[**Acessar meu portfólio online**](https://julia-castilla-portfolio.streamlit.app/)
 
 
 ## Contatos
