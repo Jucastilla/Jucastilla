@@ -23,7 +23,7 @@ Exploro ainda o uso de **Inteligência Artificial Generativa** aplicada à anál
 
 ## Meu Portfólio
 
-Meu portfólio reúne projetos que integram **análise de dados, marketing, comunicação e estratégia digital**, aplicados a diferentes contextos de negócio. Os trabalhos exploram o comportamento do consumidor, a inteligência de mercado e a análise de performance para identificar oportunidades, orientar decisões e desenvolver soluções criativas.
+Meu portfólio reúne projetos que integram **análise de dados, marketing, comunicação e estratégia digital**, aplicados a diferentes contextos de negócio. Meus projetos exploram o comportamento do consumidor, a inteligência de mercado e a análise de performance para identificar oportunidades, orientar decisões e desenvolver soluções criativas.
 
 [**Acessar meu portfólio online**](https://julia-castilla-portfolio.streamlit.app/)
 
